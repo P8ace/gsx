@@ -7,6 +7,7 @@
 *.dll
 *.so
 *.dylib
+*gsx
 
 # Test binary, built with `go test -c`
 *.test
@@ -30,3 +31,11 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+*.gsx.go
+gsx_router.go
+gsx_manifest.go
+gsx_assets.go
+gsx_i18n.go
+gsx_content.go
+public/main.css
+bin/
